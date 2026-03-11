@@ -1,0 +1,10 @@
+export default function CheckoutPage() {
+  return (
+    <div className="p-6 text-center">
+      <h1 className="text-2xl font-bold">Checkout</h1>
+      <p className="mt-2 text-gray-600">
+        Payment integration coming soon 🚀
+      </p>
+    </div>
+  );
+}
